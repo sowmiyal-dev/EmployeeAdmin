@@ -1,0 +1,18 @@
+body{font-family:Verdana,sans-serif;max-width:900px;margin:32px auto;padding:0 16px;background:#fff;color:#171717}
+body.auth{max-width:320px;margin-top:60px}
+h1{border-bottom:6px solid #FFF21A;padding-bottom:8px}
+a{color:#6b32c9}
+input{box-sizing:border-box;padding:10px;margin:0 6px 8px 0;border:2px solid #A66BFF;border-radius:6px}
+input:focus{outline:3px solid #A66BFF}
+button{padding:10px 16px;background:#FFF21A;color:#171717;border:0;border-radius:20px;font-weight:bold;cursor:pointer}
+.auth input,.auth button{display:block;width:100%;margin-bottom:10px}
+.wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th{background:#171717;color:#FFF21A}
+th,td{text-align:left;padding:10px;border-bottom:1px solid #A66BFF}
+td form{display:inline}
+td button{background:#171717;color:#fff}
+.msg{color:#a31c1b}
+html{min-height:100%;background:radial-gradient(ellipse at 100% 0,#cdb0ff 0,transparent 55%),radial-gradient(ellipse at 0 100%,#fff6a0 0,transparent 55%),#f3eefc fixed}
+body{background:rgba(255,255,255,.85);border-radius:16px;padding:8px 24px 24px;box-shadow:0 8px 30px rgba(80,40,160,.15)}
+table{background:#fff}
